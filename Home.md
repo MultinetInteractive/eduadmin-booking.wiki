@@ -57,8 +57,6 @@ We also have the possiblity to run custom code after a booking have gone through
 ##Translation
 As standard, all text is in english, but you can translate this into another language as well.
 
-Currently we only support a single language to be used. [#28 Support for multiple languages](https://github.com/MultinetInteractive/EduAdmin-WordPress/issues/28)
-
 ##Style-settings
 If you need to adjust some CSS in the plugin, this is the right place.
 
