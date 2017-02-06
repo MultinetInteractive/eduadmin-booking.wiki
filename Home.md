@@ -54,7 +54,3 @@ If you need to adjust some CSS in the plugin, this is the right place.
 We have built our stylsheet, so that it fits **most** themes, but not all. (*That's like impossible!*)
 
 And if there's something that looks strange, you can easily change it here.
-
-## Troubleshooting
-### I get 404 when I try and access any detail page
-If you go to **"General"** -> **"Permalinks"** and press **"Save"**, it should work properly
