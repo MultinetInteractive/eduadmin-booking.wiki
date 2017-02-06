@@ -43,13 +43,6 @@ We have a *single column* and a *dual column* layout
 
 You can also choose if you want to group the event-list by where it's held and if the course information should contain headers to show which field it's fetched from in [EduAdmin](http://www.eduadmin.se)
 
-## Booking view-settings
-First of we need to select which customer group we want the new customers to be saved in. Most of our customers usually have a special sub category for web customers, so they can tell their customers apart.
-
-You can select if you want to use login (which forces people to login before they can book anything).
-
-You have to choose which currency that is used (We don't do currency conversion, so select the same currency that is used in EduAdmin)
-
 ## Translation
 As standard, all text is in english, but you can translate this into another language as well.
 
