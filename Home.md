@@ -25,7 +25,7 @@ These are some required pages to make the plugin work at all:
 
 - [[List view-page|listview-settings]] (Page that lists courses/events)
 - [[Detail view-page|detailview-settings]] (**Required**, Page that shows the detailed information about a course)
-- [[Booking-page|bookingpage-settings]] (**Required**, The form where you fill in all customer and participant details)
+- [[Booking-page|Booking-page-settings]] (**Required**, The form where you fill in all customer and participant details)
 - [[Thank you-page|thankyou-page]] (**Required**, The landing page where the customer lands after they've completed their booking)
 - [[Login-page|login-page]] (*Optional*, if you use logins the customer can login and check their previous bookings)
 
