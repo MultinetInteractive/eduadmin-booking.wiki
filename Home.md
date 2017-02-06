@@ -17,7 +17,7 @@ The first thing you want to do is go to **EduAdmin** and then **Api Authenticati
 
 Here you must enter the API-key that you've receieved from our [EduAdmin-support](http://support.eduadmin.se/support/login), and then click **Save**.
 
-Second thing to do is, go to **[[General settings|general-settings]]**, where we will setup some things to make the rewriting and everything work.
+Second thing to do is, go to **[[General settings]]**, where we will setup some things to make the rewriting and everything work.
 
 Under the settings group **Rewrite-settings**, we need to enter a folder-name that the plugin uses to create it's URLs for all the courses and other pages.
 
@@ -25,11 +25,11 @@ You can also see all the shortcodes that our plugin uses to create the pages req
 
 These are some required pages to make the plugin work at all:
 
-- [[List view-page|listview-settings]] (Page that lists courses/events)
-- [[Detail view-page|detailview-settings]] (**Required**, Page that shows the detailed information about a course)
+- [[List view-page]] (Page that lists courses/events)
+- [[Detail view-page]] (**Required**, Page that shows the detailed information about a course)
 - [[Booking-page|Booking-page-settings]] (**Required**, The form where you fill in all customer and participant details)
-- [[Thank you-page|thankyou-page]] (**Required**, The landing page where the customer lands after they've completed their booking)
-- [[Login-page|login-page]] (*Optional*, if you use logins the customer can login and check their previous bookings)
+- [[Thank you-page]] (**Required**, The landing page where the customer lands after they've completed their booking)
+- [[Login-page]] (*Optional*, if you use logins the customer can login and check their previous bookings)
 
 ## List view-settings
 Here's a couple of settings you can use to customize the list experience. *(All settings does not apply to all views)*
@@ -39,7 +39,7 @@ You can choose if you want to use course images, if upcoming dates should be sho
 You also get the possibility to setup what filters you want to provide your customers with, so they can search for a specific course!
 
 ## Detail view-settings
-If you're not making a [[custom layout|custom-template]], you can choose between our two basic templates.
+If you're not making a [[Custom Layout]], you can choose between our two basic templates.
 
 We have a *single column* and a *dual column* layout
 
