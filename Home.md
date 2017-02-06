@@ -10,6 +10,8 @@ So, click **Plugins** and then **Upload plugin**, and then upload the zip-file t
 
 (We only give support on the official **unmodified** plugin)
 
+[[Troubleshooting]]
+
 ##Configuration
 The first thing you want to do is go to **EduAdmin** and then **Api Authentication**.
 
