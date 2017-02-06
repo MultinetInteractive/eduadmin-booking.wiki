@@ -21,15 +21,15 @@ Second thing to do is, go to **[[General settings]]**, where we will setup some 
 
 Under the settings group **Rewrite-settings**, we need to enter a folder-name that the plugin uses to create it's URLs for all the courses and other pages.
 
-You can also see all the shortcodes that our plugin uses to create the pages required by the plugin.
+You can also see all the [[shortcodes|Short-codes]] that our plugin uses to create the pages required by the plugin.
 
 These are some required pages to make the plugin work at all:
 
-- [[List view-page]] (Page that lists courses/events)
-- [[Detail view-page]] (**Required**, Page that shows the detailed information about a course)
-- [[Booking-page|Booking-page-settings]] (**Required**, The form where you fill in all customer and participant details)
-- [[Thank you-page]] (**Required**, The landing page where the customer lands after they've completed their booking)
-- [[Login-page]] (*Optional*, if you use logins the customer can login and check their previous bookings)
+- [[List view-page|List-Page]] (Page that lists courses/events)
+- [[Detail view-page|Detail-Page]] (**Required**, Page that shows the detailed information about a course)
+- [[Booking-page|Booking-Page]] (**Required**, The form where you fill in all customer and participant details)
+- [[Thank you-page|Thank-You-Page]] (**Required**, The landing page where the customer lands after they've completed their booking)
+- [[Login-page|Login-Page]] (*Optional*, if you use logins the customer can login and check their previous bookings)
 
 ## List view-settings
 Here's a couple of settings you can use to customize the list experience. *(All settings does not apply to all views)*
