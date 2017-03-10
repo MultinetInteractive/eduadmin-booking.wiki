@@ -23,6 +23,10 @@ Under the settings group **Rewrite-settings**, we need to enter a folder-name th
 
 You can also see all the [[shortcodes|Short-codes]] that our plugin uses to create the pages required by the plugin.
 
+Next required step is to go to **Booking-settings**, here you are required to select a **Customer Group**, where all new customers will be placed
+in EduAdmin. (You cannot complete a booking without this set).
+
+
 These are some required pages to make the plugin work at all:
 
 - [[List view-page|List-Page]] (Page that lists courses/events)
