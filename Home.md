@@ -12,7 +12,7 @@ So, click **Plugins** and then **Upload plugin**, and then upload the zip-file t
 
 [[Troubleshooting]]
 
-##Configuration
+## Configuration
 The first thing you want to do is go to **EduAdmin** and then **Api Authentication**.
 
 Here you must enter the API-key that you've receieved from our [EduAdmin-support](http://support.eduadmin.se/support/login), and then click **Save**.
