@@ -1,1 +1,1 @@
-© 2015-2017 MultiNet Interactive AB
+© 2015-2018 MultiNet Interactive AB
