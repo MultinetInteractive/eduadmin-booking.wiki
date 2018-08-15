@@ -1,12 +1,7 @@
 ## Installation
-To get the latest official version of the plugin, you can download it from [this link](http://ws10.multinet.se/edu-plugin/update.php).
-
-Otherwise you can download a version here from [GitHub](https://github.com/MultinetInteractive/EduAdmin-WordPress/releases/latest)
-
-
 In WordPress, you have to be an **administrator** so you have access to  the **Plugins**-menu.
 
-So, click **Plugins** and then **Upload plugin**, and then upload the zip-file that you downloaded.
+So, click **Plugins** and then search for EduAdmin Booking, and then install it.
 
 (We only give support on the official **unmodified** plugin)
 
